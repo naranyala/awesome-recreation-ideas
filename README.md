@@ -1,31 +1,35 @@
 # Awesome Recreation Systems
 
-A catalog of **system-programming projects centered on recreation**: rebuilding foundational mechanisms to understand how they work. These are project ideas, not a directory of existing tools.
+**Rebuild foundational system software to understand how it works.** This catalog collects project ideas—not existing tools—for small, observable recreations of operating systems, runtimes, protocols, and more.
 
-The goal is faithful learning through small, observable implementations—not production readiness or complete compatibility. Start from specifications and behavior, state limitations, and credit the designs being recreated.
+The aim is learning, not production readiness or complete compatibility. Use specifications and observable behavior as guides; make limitations clear and credit the designs you study.
 
-## Contents
+## Browse the catalog
 
-- [Execution and operating systems](#execution-and-operating-systems)
-- [Storage and data](#storage-and-data)
-- [Memory management and virtual memory](#memory-management-and-virtual-memory)
+### Systems foundations
+
+- [Execution and operating systems](#execution-and-operating-systems) · [Memory management and virtual memory](#memory-management-and-virtual-memory)
+- [Storage and data](#storage-and-data) · [Concurrency and time](#concurrency-and-time)
+- [Power and resource management](#power-and-resource-management) · [Embedded and real-time systems](#embedded-and-real-time-systems)
+
+### Interfaces and computation
+
 - [Programming languages and binary interfaces](#programming-languages-and-binary-interfaces)
 - [Networking and distributed systems](#networking-and-distributed-systems)
-- [Concurrency and time](#concurrency-and-time)
-- [Power and resource management](#power-and-resource-management)
 - [Hardware, boot, and emulation](#hardware-boot-and-emulation)
 - [Human-facing system interfaces](#human-facing-system-interfaces)
-- [Diagnostics and security](#diagnostics-and-security)
-- [Cryptography and key management](#cryptography-and-key-management)
-- [Embedded and real-time systems](#embedded-and-real-time-systems)
 - [Compression and encoding](#compression-and-encoding)
+
+### Trust and operations
+
+- [Diagnostics and security](#diagnostics-and-security) · [Cryptography and key management](#cryptography-and-key-management)
 - [Build, deployment, and compatibility](#build-deployment-and-compatibility)
-- [How to use this catalog](#how-to-use-this-catalog)
-- [Learning paths](#learning-paths)
-- [Project planning template](#project-planning-template)
-- [Testing and comparison](#testing-and-comparison)
-- [Safety and scope](#safety-and-scope)
-- [Recreation principles](#recreation-principles)
+
+### Getting started and project practice
+
+- [How to use this catalog](#how-to-use-this-catalog) · [Learning paths](#learning-paths)
+- [Project planning template](#project-planning-template) · [Testing and comparison](#testing-and-comparison)
+- [Safety and scope](#safety-and-scope) · [Recreation principles](#recreation-principles)
 
 ## Execution and operating systems
 
