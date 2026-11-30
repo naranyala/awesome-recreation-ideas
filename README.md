@@ -38,6 +38,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Init and service supervisor** — explore startup ordering, dependency management, process supervision, and shutdown.
 - **System-call tracer** — record calls, arguments, results, and durations for a process you control.
 - **Process monitor** — inspect process state and resource use through native operating-system interfaces.
+- **Signals and interruptions** — model signal delivery, masking, handlers, and the effects of interruption on blocking system calls.
 
 ## Storage and data
 
@@ -47,6 +48,9 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Embedded key-value store** — implement a log, indexes, compaction, and recovery.
 - **Relational query engine** — parse a small SQL subset and execute scans, filters, joins, and aggregates.
 - **Binary format reader and writer** — implement a documented format, validate malformed inputs, and test round trips.
+- **Virtual filesystem** — model mounts, file descriptors, and a uniform interface over files, devices, and synthetic resources.
+- **Crash-consistent filesystem** — compare write-ahead logging, ordering, and recovery after simulated interrupted writes.
+- **I/O request scheduler** — queue and reorder storage requests, then measure latency and fairness on reproducible workloads.
 
 ## Memory management and virtual memory
 
@@ -55,6 +59,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Slab allocator** — implement size-class allocation, reuse, alignment, and fragmentation inspection.
 - **Memory-mapped file layer** — recreate mappings, lazy loading, dirty pages, and writeback in a simulator.
 - **Copy-on-write process fork** — model shared pages and page faults as processes diverge; compare eager copying with deferred copying.
+- **Memory pool and arena allocator** — explore allocation lifetime, reuse, alignment, fragmentation, and bulk reclamation.
 
 ## Programming languages and binary interfaces
 
@@ -64,6 +69,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Linker** — resolve symbols and relocations in a deliberately small object format.
 - **Executable loader** — parse a documented format, map segments, and validate entry points and malformed images.
 - **Dynamic linker simulator** — explore symbol lookup, relocation, shared libraries, and version conflicts.
+- **Calling convention laboratory** — model stack frames, register arguments, return values, and foreign-function calls for a tiny ABI.
 
 ## Networking and distributed systems
 
@@ -74,6 +80,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Replicated log** — simulate leader changes, message loss, and durable append behavior.
 - **Distributed key-value store** — explore partitioning, replication, and consistency with a local multi-node harness.
 - **Membership protocol** — model failure detection and recovery without treating timeouts as certainty.
+- **IPC laboratory** — compare pipes, message queues, shared memory, and local sockets, including backpressure and peer failure.
 
 ## Concurrency and time
 
@@ -83,6 +90,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Lock-free queue** — explore atomic operations and memory ordering with stress tests and a reference model.
 - **Timer subsystem** — support deadlines, periodic timers, cancellation, and many simultaneous waiters.
 - **Monotonic clock service** — distinguish elapsed time from calendar time and test clock adjustments.
+- **Async event and signal model** — explore event delivery, masking, cancellation, and interactions with blocked tasks.
 
 ## Power and resource management
 
@@ -99,6 +107,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Device model** — expose registers and interrupts for a toy peripheral to a guest kernel.
 - **Firmware update simulator** — model image validation, interrupted updates, A/B slots, and rollback.
 - **DMA simulator** — model descriptors, buffers, completion, and boundary errors without real hardware.
+- **Device driver model** — connect a toy device's registers, interrupts, and I/O requests to a simulated kernel interface.
 
 ## Human-facing system interfaces
 
@@ -109,6 +118,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Audio mixer** — combine streams, resample, and explore buffering and latency.
 - **Locale-aware formatter** — explore number, date, and collation rules without assuming one global locale.
 - **Keyboard input translator** — model key events, modifiers, compose sequences, and layout mapping.
+- **Unicode text laboratory** — explore normalization, grapheme segmentation, bidirectional text, and display-width edge cases.
 
 ## Diagnostics and security
 
@@ -118,6 +128,10 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Capability sandbox** — expose explicit resources and test that unauthorized operations fail closed.
 - **Syscall filter** — define a policy for a toy operating system and verify allowed and rejected calls.
 - **Parser fuzz harness** — generate malformed inputs and minimize failures; test only software you own or are authorized to assess.
+- **Stack unwinder and symbolizer** — use symbols and frame metadata to turn saved instruction addresses into inspectable call stacks.
+- **Permissions and access-control model** — simulate users, groups, mode bits, access-control lists, privilege transitions, and audit records.
+- **Process isolation simulator** — model namespaces or resource groups and test how configuration affects isolation boundaries.
+- **Resource exhaustion laboratory** — simulate file-descriptor limits, queue overflow, and memory pressure; compare failure and recovery policies.
 
 ## Cryptography and key management
 
@@ -132,6 +146,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Interrupt controller model** — implement priorities, masking, pending interrupts, and nested delivery for toy devices.
 - **Embedded event loop** — build a fixed-memory event dispatcher and study bounded queues and overload behavior.
 - **Watchdog and recovery model** — simulate heartbeat deadlines, reset causes, and safe recovery paths.
+- **Memory-pressure policy simulator** — model allocation failures, reclamation, and workload behavior under constrained memory.
 
 ## Compression and encoding
 
@@ -149,6 +164,7 @@ The aim is learning, not production readiness or complete compatibility. Use spe
 - **Compatibility syscall layer** — translate a small foreign API onto a host interface and document mismatches.
 - **Protocol compatibility shim** — bridge two intentionally small protocol versions and test edge cases.
 - **Legacy format converter** — preserve metadata where possible and report lossy conversions.
+- **Boot configuration and initramfs builder** — model configuration discovery, environment setup, dependency ordering, and a minimal boot-time root filesystem.
 
 ## How to use this catalog
 
